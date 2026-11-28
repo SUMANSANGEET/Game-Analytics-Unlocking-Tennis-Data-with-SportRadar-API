@@ -16,7 +16,7 @@ from sqlalchemy import create_engine, inspect, text
 # ───────────────────────── profile (edit once) ─────────────────────────
 AUTHOR = "P Suman Sangeet, Ritika Tripathi, Prakhar Singh, Abhay Kumar Vishwakarma"
 ROLE = "INNOVEXIS Data Science & Gen AI · PGDM Big Data Analytics"
-LINKS = {"GitHub": "https://github.com/SUMANSANGEET", "LinkedIn": "www.linkedin.com/in/p-suman-sangeet"}  # blank = hidden
+LINKS = {"GitHub": "https://github.com/SUMANSANGEET", "LinkedIn": "https://www.linkedin.com/in/p-suman-sangeet/"}  # blank = hidden
 
 st.set_page_config(page_title="Tennis Intelligence 360", page_icon="🎾", layout="wide")
 SEQ = ["#0F766E", "#2563EB", "#F59E0B", "#DB2777", "#7C3AED", "#16A34A", "#EA580C", "#0891B2"]
